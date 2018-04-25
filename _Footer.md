@@ -1,1 +1,1 @@
-<a style = 'text-align = center'>![](https://upload.wikimedia.org/wikipedia/en/thumb/0/00/IBM_Watson_Logo_2017.png/220px-IBM_Watson_Logo_2017.png)</a>
+25 de Abril del 2018
